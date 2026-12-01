@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flora Skin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="site-page home-page">
+
+<header>
+  <h1>🌸 Flora Skin</h1>
+  <p>สวยใสในราคานักเรียน</p>
+</header>
+
+<nav>
+  <a href="index.html" class="active">หน้าแรก</a>
+  <a href="products.html">สินค้า</a>
+  <a href="cart.html">ตะกร้าสินค้า</a>
+  <a href="admin.html">ระบบหลังบ้าน</a>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-glow"></div>
+  <div class="hero-aura" aria-hidden="true">
+    <span class="aura-ring ring-one"></span>
+    <span class="aura-ring ring-two"></span>
+    <span class="aura-ring ring-three"></span>
+  </div>
+  <div class="hero-stars" aria-hidden="true">
+    <span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+    <span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+  </div>
+  <div class="sakura-petals" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="hero-hearts" aria-hidden="true">
+    <span>♥</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span>
+  </div>
+  <div class="hero-ribbons" aria-hidden="true">
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+  </div>
+  <div class="hero-sparkles" aria-hidden="true">
+    <span style="--x:8%;--y:18%;--delay:.1s">✦</span>
+    <span style="--x:17%;--y:72%;--delay:.8s">♡</span>
+    <span style="--x:29%;--y:32%;--delay:1.4s">✧</span>
+    <span style="--x:42%;--y:15%;--delay:.5s">♡</span>
+    <span style="--x:57%;--y:78%;--delay:1.9s">✦</span>
+    <span style="--x:68%;--y:24%;--delay:1.1s">♡</span>
+    <span style="--x:81%;--y:68%;--delay:.3s">✧</span>
+    <span style="--x:91%;--y:28%;--delay:1.6s">♡</span>
+  </div>
+  <div class="hero-content">
+    <p class="hero-badge">✨ พิเศษสำหรับสาว ๆ ที่รักผิวตัวเอง</p>
+    <h2>คุชชั่นงานผิว ราคาน่ารัก 💗</h2>
+    <p>คุณภาพดี ใช้ง่าย ราคาเบา ๆ</p>
+    <p>เริ่มต้นเพียง 79 บาท!</p>
+    <button onclick="location.href='products.html'">
+      เลือกซื้อสินค้า
+      <span aria-hidden="true">→</span>
+    </button>
+  </div>
+</section>
+
+<footer id="contact">
+  <h3>🌸 Flora Skin</h3>
+  <p>ขอบคุณที่สนับสนุนร้านเล็ก ๆ ของเรา</p>
+  <p>ติดต่อสั่งซื้อ: LINE 0950905099 / Instagram.netnaphat ของร้าน</p>
+  <p>© 2026 Flora Skin</p>
+</footer>
+
+<div id="imageModal" class="image-modal" hidden onclick="closeImage()">
+  <button class="image-modal-close" type="button" onclick="closeImage()">×</button>
+  <img id="modalImage" alt="รูปสินค้า">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ระบบหลังบ้าน - Flora Skin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="site-page">
+  <header>
+    <h1>🌸 Flora Skin</h1>
+    <p>สวยใสในราคานักเรียน</p>
+  </header>
+
+  <nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="products.html">สินค้า</a>
+    <a href="cart.html">ตะกร้าสินค้า</a>
+    <a href="admin.html" class="active">ระบบหลังบ้าน</a>
+  </nav>
+
+  <main>
+    <section class="admin" id="admin">
+      <h2>🔐 ระบบหลังบ้าน</h2>
+
+      <form id="adminLogin" class="admin-login" onsubmit="adminLogin(event)">
+        <p>กรุณาใส่รหัสผ่านเพื่อเข้าสู่ระบบ</p>
+        <input id="adminPassword" type="password" placeholder="รหัสผ่าน" autocomplete="current-password">
+        <button type="submit">เข้าสู่ระบบ</button>
+      </form>
+
+      <div id="adminPanel" class="admin-panel" hidden>
+        <div class="admin-header">
+          <h3>จัดการสินค้าและคำสั่งซื้อ</h3>
+          <button class="logout-button" onclick="adminLogout()">ออกจากระบบ</button>
+        </div>
+
+        <h4 class="admin-section-title">รายการสินค้า</h4>
+        <div id="adminProducts"></div>
+
+        <h4 class="admin-section-title">รายการคำสั่งซื้อ</h4>
+        <div id="orderList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h3>🌸 Flora Skin</h3>
+    <p>ขอบคุณที่สนับสนุนร้านเล็ก ๆ ของเรา</p>
+    <p>ติดต่อสั่งซื้อ: LINE 0950905099 / Instagram.netnaphat ของร้าน</p>
+    <p>© 2026 Flora Skin</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

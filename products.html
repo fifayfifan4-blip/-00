@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สินค้า - Flora Skin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="site-page products-page">
+  <header>
+    <h1>🌸 Flora Skin</h1>
+    <p>สวยใสในราคานักเรียน</p>
+  </header>
+
+  <nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="products.html" class="active">สินค้า</a>
+    <a href="cart.html">ตะกร้าสินค้า</a>
+    <a href="admin.html">ระบบหลังบ้าน</a>
+  </nav>
+
+  <main>
+    <section class="products" id="products">
+      <div class="products-decor" aria-hidden="true">
+        <span class="product-petal petal-1"></span>
+        <span class="product-petal petal-2"></span>
+        <span class="product-petal petal-3"></span>
+        <span class="product-petal petal-4"></span>
+        <span class="product-petal petal-5"></span>
+        <span class="product-petal petal-6"></span>
+        <span class="product-petal petal-7"></span>
+        <span class="product-petal petal-8"></span>
+        <span class="product-spark spark-1">✦</span>
+        <span class="product-spark spark-2">♡</span>
+        <span class="product-spark spark-3">✧</span>
+        <span class="product-spark spark-4">♡</span>
+      </div>
+      <h2>🌷 สินค้าของเรา</h2>
+      <div class="product-list"></div>
+    </section>
+
+  </main>
+
+  <footer id="contact">
+    <h3>🌸 Flora Skin</h3>
+    <p>ขอบคุณที่สนับสนุนร้านเล็ก ๆ ของเรา</p>
+    <p>ติดต่อสั่งซื้อ: LINE 0950905099 / Instagram.netnaphat ของร้าน</p>
+    <p>© 2026 Flora Skin</p>
+  </footer>
+
+  <div id="imageModal" class="image-modal" hidden onclick="closeImage()">
+    <button class="image-modal-close" type="button" onclick="closeImage()">×</button>
+    <img id="modalImage" alt="รูปสินค้า">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
